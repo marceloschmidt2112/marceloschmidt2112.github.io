@@ -1,21 +1,17 @@
 {
-  "updated": "2026-12-15T22:30:07+00:00",
+  "updated": "2026-12-16T22:30:06+00:00",
   "source": "Yahoo Finance (query1.finance.yahoo.com)",
   "instruments": [
     {
       "symbol": "^IRX",
       "name": "3-Month T-Bill",
       "why": "Closely tracks Fed policy and cash yields.",
-      "last": 4.272,
-      "prev_close": 4.263,
-      "change_bp": 0.9,
+      "last": 4.275,
+      "prev_close": 4.272,
+      "change_bp": 0.3,
       "range_low": 3.658,
-      "range_high": 4.272,
+      "range_high": 4.275,
       "history": [
-        {
-          "t": 1781785200,
-          "y": 3.658
-        },
         {
           "t": 1782130800,
           "y": 3.68
@@ -511,9 +507,13 @@
         {
           "t": 1797340800,
           "y": 4.272
+        },
+        {
+          "t": 1797427200,
+          "y": 4.275
         }
       ],
-      "regular_market_time": 1797364794,
+      "regular_market_time": 1797451195,
       "currency": "USD",
       "exchange": "CGI"
     },
@@ -521,16 +521,12 @@
       "symbol": "^FVX",
       "name": "5-Year Treasury",
       "why": "Sensitive to medium-term rate expectations.",
-      "last": 4.673,
-      "prev_close": 4.705,
-      "change_bp": -3.2,
+      "last": 4.725,
+      "prev_close": 4.673,
+      "change_bp": 5.2,
       "range_low": 4.13,
       "range_high": 5.089,
       "history": [
-        {
-          "t": 1781785200,
-          "y": 4.225
-        },
         {
           "t": 1782130800,
           "y": 4.287
@@ -1026,9 +1022,13 @@
         {
           "t": 1797340800,
           "y": 4.673
+        },
+        {
+          "t": 1797427200,
+          "y": 4.725
         }
       ],
-      "regular_market_time": 1797364794,
+      "regular_market_time": 1797451195,
       "currency": "USD",
       "exchange": "CGI"
     },
@@ -1036,16 +1036,12 @@
       "symbol": "^TNX",
       "name": "10-Year Treasury",
       "why": "Most important benchmark for mortgages, valuations, and the economy.",
-      "last": 4.839,
-      "prev_close": 4.859,
-      "change_bp": -2.0,
+      "last": 4.895,
+      "prev_close": 4.839,
+      "change_bp": 5.6,
       "range_low": 4.372,
       "range_high": 5.311,
       "history": [
-        {
-          "t": 1781785200,
-          "y": 4.451
-        },
         {
           "t": 1782130800,
           "y": 4.509
@@ -1541,9 +1537,13 @@
         {
           "t": 1797340800,
           "y": 4.839
+        },
+        {
+          "t": 1797427200,
+          "y": 4.895
         }
       ],
-      "regular_market_time": 1797364794,
+      "regular_market_time": 1797451195,
       "currency": "USD",
       "exchange": "CGI"
     },
@@ -1551,16 +1551,12 @@
       "symbol": "^TYX",
       "name": "30-Year Treasury",
       "why": "Long-term inflation and government debt expectations.",
-      "last": 5.243,
-      "prev_close": 5.242,
-      "change_bp": 0.1,
+      "last": 5.298,
+      "prev_close": 5.243,
+      "change_bp": 5.5,
       "range_low": 4.856,
       "range_high": 5.665,
       "history": [
-        {
-          "t": 1781785200,
-          "y": 4.901
-        },
         {
           "t": 1782130800,
           "y": 4.947
@@ -2056,9 +2052,13 @@
         {
           "t": 1797340800,
           "y": 5.243
+        },
+        {
+          "t": 1797427200,
+          "y": 5.298
         }
       ],
-      "regular_market_time": 1797364794,
+      "regular_market_time": 1797451195,
       "currency": "USD",
       "exchange": "CGI"
     }
